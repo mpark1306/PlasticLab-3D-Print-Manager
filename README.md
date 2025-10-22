@@ -299,19 +299,13 @@ For issues, questions, or feature requests, please open an issue on the project 
 ## Future Enhancements
 
 Potential features for future versions:
-- 🔍 Search functionality
-- 📸 Add photos of completed prints
 - ⏱️ Time tracking for prints
 - 💰 Cost calculation (filament usage)
-- 📤 Export/import functionality
-- ☁️ Cloud backup integration
 - 🖨️ Printer management (if you have multiple printers)
 - 📧 Notifications/reminders
 
 ## Acknowledgments
 
-Built with love for the 3D printing community! 🎨🖨️
+Built with love for the 3D printing community!
 
 ---
-
-**Happy Printing!** 🎉
