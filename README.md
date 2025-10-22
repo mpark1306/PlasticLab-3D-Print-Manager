@@ -1,4 +1,5 @@
-# PlasticLab 🎨🖨️
+# PlasticLab
+<img width="500" height="500" alt="icon" src="https://github.com/user-attachments/assets/44887808-31af-4aff-9887-3e01ea31fba3" />
 
 > Your friendly 3D print manager - because keeping track of 47 STL files named "final_FINAL_v3_really_final.stl" shouldn't be this hard!
 
