@@ -19,7 +19,7 @@ A simple, clean desktop app that helps you organize your 3D printing projects. W
 - **Track Status** - Know what's printing, what's done, and what's still in the queue
 - **Count Copies** - Need 4 of these? Just set the quantity
 - **Dark Theme** - Easy on the eyes during those late-night print sessions
-- **Works Everywhere** - Ubuntu, Windows, wherever you need it
+- **Works on Both Windows and Ubuntu 24.04**
 
 ## Why PlasticLab?
 
