@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.2.0
+Type=Application
+Name=PlasticLab
+GenericName=3D Print Manager
+Comment=Organize and track your 3D printing projects
+Exec=/opt/plasticlab/run.sh
+Icon=/opt/plasticlab/icon.png
+Terminal=false
+Categories=Utility;Office;Database;
+Keywords=3d;print;printing;stl;maker;management;
+StartupNotify=true
